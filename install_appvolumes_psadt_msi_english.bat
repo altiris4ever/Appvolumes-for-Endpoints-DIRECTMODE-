@@ -5,7 +5,7 @@ setlocal EnableExtensions EnableDelayedExpansion
 rem ========================= BASIC CONFIG =========================
 set "APPCAPTURE=C:\Program Files\Omnissa\AppVolumes\Agent\appcapture.exe"
 set "PKG_BASE=C:\Temp\Packages"
-set "INCLUDE_VERSION_IN_NAME=0"  rem 1 to append version to AppName
+set "INCLUDE_VERSION_IN_NAME=1"  rem change 0 to not append version to AppName
 rem =================================================================
 
 rem --- Resolve script dir (keep trailing backslash)
