@@ -1,4 +1,5 @@
 @echo off
+rem Created by https://github.com/altiris4ever/
 setlocal EnableExtensions EnableDelayedExpansion
 rem ========================= BASIC CONFIG =========================
 set "APPCAPTURE=C:\Program Files\Omnissa\AppVolumes\Agent\appcapture.exe"
